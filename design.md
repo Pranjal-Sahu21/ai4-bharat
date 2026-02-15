@@ -7,7 +7,7 @@ The system is divided into independent components communicating through APIs, en
 
 ## 2. System Components
 
-### 2.1 Frontend (React + Tailwind CSS)
+### 2.1 Frontend (React <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="20" /> + Tailwind CSS <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" alt="Tailwind CSS" width="20" />)
 
 The frontend serves as the primary interface for citizens and administrators.
 **Responsibilities:**
@@ -26,7 +26,7 @@ The frontend serves as the primary interface for citizens and administrators.
 - Responsive design
 - PWA-ready structure
 
-### 2.2 Backend (Node.js + Express)
+### 2.2 Backend (Node.js <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="20" /> + Express <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" width="20" />)
 
 Acts as the central orchestration layer connecting UI, AI services, and database.
 **Responsibilities:**
@@ -38,7 +38,7 @@ Acts as the central orchestration layer connecting UI, AI services, and database
 - Business logic execution
 - Communication with AI microservices
 
-### 2.3 AI Services (FastAPI)
+### 2.3 AI Services (FastAPI <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="20" />)
 
 Dedicated AI microservice handling NLP, OCR, and intelligent processing.
 **Responsibilities:**
@@ -55,7 +55,7 @@ Dedicated AI microservice handling NLP, OCR, and intelligent processing.
 - GPU-friendly deployment
 - Model isolation from core backend
 
-### 2.4 Database (MongoDB Atlas)
+### 2.4 Database (MongoDB Atlas <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="20" />)
 
 Central storage system for structured and vector data.
 **Stores:**
@@ -70,7 +70,7 @@ Central storage system for structured and vector data.
 
 - Vector Search for semantic scheme discovery.
 
-### 2.5 Voice Layer (Twilio Integration)
+### 2.5 Voice Layer (Twilio Integration <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/twilio.svg" alt="Twilio" width="20" />)
 
 Voice interface enabling accessibility for users with limited digital literacy.
 **Capabilities:**
@@ -136,6 +136,7 @@ Used for:
 ### 4.3 OCR Pipeline
 
 Used for document analysis and extraction.
+
 **Pipeline:**
 
 1. Document upload
@@ -195,19 +196,3 @@ JanSarkar is designed to scale across increasing users and services.
 - Compatible with cloud platforms
 - Horizontal scaling capability
 - Stateless API design
-
-## 7. Design Principles
-
-- Accessibility-first architecture
-- Modular system components
-- AI as a supporting layer, not replacement
-- Security by design
-- Future-proof scalability
-
-## 8. Future Enhancements
-
-- Full IVR integration for feature phones
-- Predictive scheme recommendations
-- Real-time government API integrations
-- Offline-first support for rural areas
-- Advanced analytics dashboard
