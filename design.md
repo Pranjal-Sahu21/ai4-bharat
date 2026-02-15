@@ -1,6 +1,6 @@
-# JanSarkar — System Design Document
+# JanSarkar — System Architecture & Design
 
-## 1. System Overview
+## 1. Project Overview
 
 JanSarkar follows a modular, AI-centric architecture designed to provide seamless access to government services through multiple channels such as web, WhatsApp, voice interfaces, and browser extensions.
 The system is divided into independent components communicating through APIs, enabling scalability, maintainability, and easy future expansion.
@@ -10,6 +10,7 @@ The system is divided into independent components communicating through APIs, en
 ### 2.1 Frontend (React <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="20" /> + Tailwind CSS <img src="./imgs/tailwind%20logo.png" alt="Tailwind CSS" height="20" />)
 
 The frontend serves as the primary interface for citizens and administrators.
+
 **Responsibilities:**
 
 - User dashboard interface
@@ -29,6 +30,7 @@ The frontend serves as the primary interface for citizens and administrators.
 ### 2.2 Backend (Node.js <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="20" /> + Express <img src="https://img.shields.io/badge/EX-000000?logo=express&logoColor=white&label=&style=flat&labelColor=000000" alt="Express" height="20" />)
 
 Acts as the central orchestration layer connecting UI, AI services, and database.
+
 **Responsibilities:**
 
 - Authentication & authorization
@@ -41,6 +43,7 @@ Acts as the central orchestration layer connecting UI, AI services, and database
 ### 2.3 AI Services (FastAPI <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="20" />)
 
 Dedicated AI microservice handling NLP, OCR, and intelligent processing.
+
 **Responsibilities:**
 
 - Semantic search processing
@@ -58,6 +61,7 @@ Dedicated AI microservice handling NLP, OCR, and intelligent processing.
 ### 2.4 Database (MongoDB Atlas <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="20" />)
 
 Central storage system for structured and vector data.
+
 **Stores:**
 
 - User profiles
@@ -73,6 +77,7 @@ Central storage system for structured and vector data.
 ### 2.5 Voice Layer (Twilio Integration <img src="./imgs/twilio%20logo.webp" alt="Twilio" height="20" />)
 
 Voice interface enabling accessibility for users with limited digital literacy.
+
 **Capabilities:**
 
 - Speech-to-text conversion
@@ -83,13 +88,14 @@ Voice interface enabling accessibility for users with limited digital literacy.
 ### 2.6 Browser Extension
 
 Enables automatic form filling on external government portals.
+
 **Functionality:**
 
 - Detect form fields dynamically
 - Fetch user data securely
 - Auto-fill forms using stored profile data
 
-**Benefit:** reduces repetitive manual entry and application time.
+**Benefit :** reduces repetitive manual entry and application time.
 
 ## 3. Data Flow
 
