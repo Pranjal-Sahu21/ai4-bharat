@@ -7,7 +7,7 @@ The system is divided into independent components communicating through APIs, en
 
 ## 2. System Components
 
-### 2.1 Frontend (React <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="20" /> + Tailwind CSS <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" alt="Tailwind CSS" width="20" />)
+### 2.1 Frontend (React <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="20" /> + Tailwind CSS <img src="./imgs/tailwind%20logo.png" alt="Tailwind CSS" height="20" />)
 
 The frontend serves as the primary interface for citizens and administrators.
 **Responsibilities:**
@@ -26,7 +26,7 @@ The frontend serves as the primary interface for citizens and administrators.
 - Responsive design
 - PWA-ready structure
 
-### 2.2 Backend (Node.js <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="20" /> + Express <img src="https://img.shields.io/badge/Express.js-F5F5F5?logo=express&logoColor=000000&labelColor=F5F5F5&style=flat" alt="Express" height="20" />)
+### 2.2 Backend (Node.js <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="20" /> + Express <img src="https://img.shields.io/badge/EX-000000?logo=express&logoColor=white&label=&style=flat&labelColor=000000" alt="Express" height="20" />)
 
 Acts as the central orchestration layer connecting UI, AI services, and database.
 **Responsibilities:**
