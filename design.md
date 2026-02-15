@@ -7,7 +7,7 @@ The system is divided into independent components communicating through APIs, en
 
 ## 2. System Components
 
-### 2.1 Frontend (React <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="20" /> + Tailwind CSS <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" alt="Tailwind CSS" width="20" />)
+### 2.1 Frontend (React <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="20" /> + Tailwind CSS <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/tailwindcss.svg" alt="Tailwind CSS" width="20" />)
 
 The frontend serves as the primary interface for citizens and administrators.
 **Responsibilities:**
@@ -26,7 +26,7 @@ The frontend serves as the primary interface for citizens and administrators.
 - Responsive design
 - PWA-ready structure
 
-### 2.2 Backend (Node.js <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="20" /> + Express <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" width="20" />)
+### 2.2 Backend (Node.js <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="20" /> + Express <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/express.svg" alt="Express" width="20" />)
 
 Acts as the central orchestration layer connecting UI, AI services, and database.
 **Responsibilities:**
@@ -120,7 +120,7 @@ The AI layer combines multiple models and pipelines to support intelligent inter
 
 ### 4.1 Semantic Search
 
-- **Model:** all-MiniLM-L6-v2
+- **Model:** openAI model
 - Converts scheme descriptions and queries into embeddings.
 - Enables meaning-based search rather than keyword matching.
 
