@@ -70,7 +70,7 @@ Central storage system for structured and vector data.
 
 - Vector Search for semantic scheme discovery.
 
-### 2.5 Voice Layer (Twilio Integration <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/twilio.svg" alt="Twilio" width="20" />)
+### 2.5 Voice Layer (Twilio Integration <img src="https://img.shields.io/badge/Twilio-FF0000?logo=twilio&logoColor=white&labelColor=FF0000&style=flat" alt="Twilio" height="20" />)
 
 Voice interface enabling accessibility for users with limited digital literacy.
 **Capabilities:**
